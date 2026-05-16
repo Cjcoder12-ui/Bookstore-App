@@ -1,0 +1,10 @@
+/bookstore-app
+   /css
+      styles.css
+   /pages
+      index.html
+      order.html
+      browse.html   (optional for now)
+      cart.html     (optional for now)
+   /assets
+      (images go here)
